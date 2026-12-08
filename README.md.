@@ -1,0 +1,50 @@
+# PhotoCarbon-BAC: A Photocatalytic And Activated Carbon-Based Bioadsorbent System for Antibiotics and Contaminant Removal
+
+## Problem Statement
+
+Industrial wastewater contains antibiotics and other chemical contaminants that can persist in the environment and cause serious water pollution. Conventional wastewater treatment methods may not completely remove these pollutants. The presence of residual antibiotics can also contribute to antimicrobial resistance. Therefore, an efficient and sustainable treatment approach is needed to remove antibiotics and other contaminants from industrial wastewater.
+
+## Description
+
+PhotoCarbon-BAC is an integrated wastewater treatment system that combines photocatalysis and an activated carbon-based bioadsorbent approach for the removal of antibiotics and other contaminants. The system utilizes photocatalytic activity to degrade pollutants and the adsorption properties of activated carbon-based materials to capture contaminants. By combining these approaches, the project aims to develop an effective and sustainable solution for industrial wastewater treatment.
+
+## Key Features
+
+- Photocatalytic degradation of selected antibiotics and contaminants.
+- Activated carbon-based bioadsorbent system for pollutant removal.
+- Integration of photocatalysis and adsorption techniques.
+- Development of an integrated wastewater treatment approach.
+- Evaluation of contaminant removal efficiency.
+- Potential application in industrial wastewater treatment.
+
+## Technologies Used
+
+- Photocatalysis
+- Activated carbon technology
+- Bioadsorption
+- Environmental biotechnology
+- Wastewater treatment techniques
+- Material characterization techniques
+
+## Tools Used
+
+- Laboratory equipment and glassware
+- Analytical instruments for experimental analysis
+- Microsoft Word
+- Microsoft PowerPoint
+- Git and GitHub
+
+## Team Members
+
+| Name | Roll Number | Role |
+|---|---|---|
+| Joshitha K | 7376242BT144 | Literature Review and Documentation |
+| Guruprasad S | 7376242BT132 | Photocatalytic System Development |
+| Asma Sulthana C | 7376242BT109 | Activated Carbon-Based Bioadsorbent Development |
+| Sivanesh A | 7376242BT203 | Experimental Setup and Testing |
+| Karthick Rosshan S | 7376252BT148 | Characterization and Data Analysis |
+| Lakshmanan S | 7376252BT155 | Wastewater Treatment and Performance Evaluation |
+
+## How to Run
+
+To be added.
